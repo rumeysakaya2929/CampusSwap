@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "CampusSwap",
+    "slug": "CampusSwap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/campusswap-logo.png",
+    "scheme": "campusswap",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/campusswap-logo.png"
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/campusswap-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0C285A",
+          "image": "./assets/images/campusswap-logo.png",
+          "imageWidth": 180
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
